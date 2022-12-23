@@ -12,7 +12,7 @@ Why write a good issues? ___ link.
 To summarize, it can save us *a lot* more time than the time it takes to write an issue if we know: 
 * exactly what we're working on instead of wasting time on an unrelated thing
 * if it's too hard, or not interesting enough to work on it much 
-* how important it is, etc.
+* how important it is, and therefore how much time/effort to put in it.
 
 Have a descriptive title, label with tags, and assign people. Tag it with backend/frontend and high/medium/low priority at least. Bug if it's a bug. If it's not a bug but it's just hard to understand, then tag it with _________.
 
