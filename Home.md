@@ -26,8 +26,8 @@ Info to include in description:
 * How many people should work on this issue
 * What tasks should be done (actionable)
 
-Feel free to format with emphasis like italics, underlines, etc to make your point more clear!
-
+Feel free to format with emphasis like italics, underlines, etc to make your point more clear! And it's better to write too much than too little. 
+If you want to link helpful resources you've used, that's great and an easy addition to your issue.
 
 
 
