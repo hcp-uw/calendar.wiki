@@ -4,7 +4,7 @@ Welcome to the calendar wiki!
 
 - [How to use the calendar library and npm](https://github.com/Husky-Coding-Project/calendar/wiki/How-to-use-the-calendar-library-and-npm)
 
-## How to write an issue 
+# How to write an issue 
 
 [Github docs](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 Why write a good issues? ___ link. 
