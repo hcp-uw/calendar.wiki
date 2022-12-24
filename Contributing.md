@@ -11,7 +11,7 @@ To summarize, it can save us *a lot* more time than the time it takes to write a
 
 # How to write an issue 
 
-Have a descriptive title, label with tags, and assign people. Tag it with backend/frontend and high/medium/low priority at least. Bug if it's a bug. If it's not a bug but it's just hard to understand, then tag it with _________.
+Have a descriptive title, label with tags, and assign people. Tag it with backend/frontend and high/medium/low priority at least. Bug if it's a bug. If it's not a bug but it's just hard to understand, then tag it with _________. Remember the MVP tag or post-MVP tag.
 
 Info to include in description: 
 * What is the problem/context 
