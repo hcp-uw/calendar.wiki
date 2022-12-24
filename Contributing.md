@@ -24,3 +24,9 @@ Info to include in description:
 
 Feel free to format with emphasis like italics, underlines, etc to make your point more clear! And it's better to write too much than too little. 
 If you want to link helpful resources you've used, that's great and an easy addition to your issue.
+
+# Link a pull request to an issue 
+
+[Docs on it](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) 
+
+Just by mentioning the issue number in the PR.
