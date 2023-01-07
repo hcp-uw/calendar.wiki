@@ -1,4 +1,4 @@
-Welcome to the calendar wiki!
+Important links:
 
 - [Our Google Drive with all docs](https://drive.google.com/drive/u/1/folders/1bw7rdkD1HVfl8erW0FRDbAKPImOnzCZB)
 
