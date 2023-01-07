@@ -1,4 +1,4 @@
-Important links:
+# Important links:
 
 - [Our Google Drive with all docs](https://drive.google.com/drive/u/1/folders/1bw7rdkD1HVfl8erW0FRDbAKPImOnzCZB)
 
@@ -11,6 +11,16 @@ Important links:
 
 Less important: 
 - [Coda: kind of an archive of old meeting notes...](https://coda.io/d/Calendar-Team_dhWCRP6W-DT/Notes_suC83#_lu-9M)
+
+# PRIORITIES 
+
+- High: Event creation 
+   - Affects: keyboard shortcuts regarding event creation, events interacting with the database somehow 
+- High: Research how to make a Single Page Application
+   - Affects: settings page, and pretty much everything 
+   - Something to research: React and / or Express for making SPA
+- Medium-high: settings popup. Customizability is a core part of our web app.
+- Medium: Keyboard shortcuts 
 
 
 
