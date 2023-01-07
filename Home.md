@@ -7,10 +7,9 @@
 
 - [Specs doc](https://docs.google.com/document/d/18Sh4hojpgDGWxAdAuDT_yuAtuzPvxA33YcHky5z67dI/edit). Has MVP, vision, etc.
 
-- [GDoc: plans and old agendas](https://docs.google.com/document/d/1fOdsL1sbnLX8wwgIyBT-tcB2TlTtQFD7zp_gff91SZ4/edit#)
+- [Planning doc!](https://docs.google.com/document/d/1fOdsL1sbnLX8wwgIyBT-tcB2TlTtQFD7zp_gff91SZ4/edit#)
 
-Less important: 
-- [Coda: kind of an archive of old meeting notes...](https://coda.io/d/Calendar-Team_dhWCRP6W-DT/Notes_suC83#_lu-9M)
+- [Coda docs. Nice cuz it has dynamic tables!](https://coda.io/d/Calendar-Team_dhWCRP6W-DT/Notes_suC83#_lu-9M) - kind of an archive of old meeting notes, but resources are here too!
 
 # Priorities
 
