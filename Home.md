@@ -3,8 +3,7 @@ Welcome to the calendar wiki!
 - [GDoc: list of small tasks and questions](https://docs.google.com/document/d/19BBly2RRFNrumXl5bWLurmyiKJDSaHddzope4JLPraA/edit#)
 - [Google Calendar w/timeline](https://calendar.google.com/calendar/u/1?cid=Y18xMjUxNDQxYmM5NzU4NGE3ODEwMTc1YWFlYTBlNTcwYTJkNzU1Njc1YTliNzg2NjgyOTE3MDc1NWNiZGU2YWZlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
 
-- [Specs doc](https://docs.google.com/document/d/18Sh4hojpgDGWxAdAuDT_yuAtuzPvxA33YcHky5z67dI/edit)
-   - has MVP, vision, etc.
+- [Specs doc](https://docs.google.com/document/d/18Sh4hojpgDGWxAdAuDT_yuAtuzPvxA33YcHky5z67dI/edit). Has MVP, vision, etc.
 
 - [GDoc: plans and old agendas](https://docs.google.com/document/d/1fOdsL1sbnLX8wwgIyBT-tcB2TlTtQFD7zp_gff91SZ4/edit#)
 
