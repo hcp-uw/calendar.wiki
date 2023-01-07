@@ -1,5 +1,7 @@
 Welcome to the calendar wiki!
 
+- [Our Google Drive with all docs](https://drive.google.com/drive/u/1/folders/1bw7rdkD1HVfl8erW0FRDbAKPImOnzCZB)
+
 - [GDoc: list of small tasks and questions](https://docs.google.com/document/d/19BBly2RRFNrumXl5bWLurmyiKJDSaHddzope4JLPraA/edit#)
 - [Google Calendar w/timeline](https://calendar.google.com/calendar/u/1?cid=Y18xMjUxNDQxYmM5NzU4NGE3ODEwMTc1YWFlYTBlNTcwYTJkNzU1Njc1YTliNzg2NjgyOTE3MDc1NWNiZGU2YWZlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
 
