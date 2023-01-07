@@ -12,7 +12,7 @@
 Less important: 
 - [Coda: kind of an archive of old meeting notes...](https://coda.io/d/Calendar-Team_dhWCRP6W-DT/Notes_suC83#_lu-9M)
 
-# PRIORITIES 
+# Priorities
 
 - High: Event creation 
    - Affects: keyboard shortcuts regarding event creation, events interacting with the database somehow 
